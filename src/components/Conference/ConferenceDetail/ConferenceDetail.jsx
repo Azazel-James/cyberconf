@@ -23,7 +23,7 @@ export function ConferenceDetail() {
                 <p>Durée: {conference.duration ? `${conference.duration}h` : "Inconnue"}</p>
                 <p className="py-3">{conference.content}</p>
             </div>
-            <div style={{backgroundColor: secondary}} className="flex justify-around border-t-4 text-gray-100 p-5 border-gray-300">
+            <div style={{backgroundColor: secondary}} className="flex md:flex-row md:gap-5 flex-col justify-around border-t-4  text-gray-100 p-5 border-gray-300">
             <div>
                 <h3 className="text-2xl py-1 font-semibold">Intervenants:</h3>
                 <ul>
