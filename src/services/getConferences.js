@@ -1,11 +1,16 @@
-import {BASE_URL, DEFAULT_HEADERS} from "../constants/serviceConst.js";
+import {BASE_URL} from "../constants/serviceConst.js";
 
 const url = `/conferences`;
 
 export async function request(path, signal) {
     const response = await fetch(`${BASE_URL}${path}`, {signal});
+
     if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
+        if (response.status === 404) {
+            throw new Error("404");
+        } else {
+            throw new Error(`HTTP ${response.status}`);
+        }
     }
     return response.json();
 }
