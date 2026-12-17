@@ -2,10 +2,7 @@ import { createRoot } from 'react-dom/client'
 import {RouterProvider} from "react-router/dom";
 import {createBrowserRouter} from "react-router";
 import './index.css'
-import App from './App.jsx'
-import {Layout, Conference} from "./components/index.js";
-import {ConferenceDetail} from "./components/Conference/[id]/ConferenceDetail.jsx";
-import {Page404} from "./components/Page404/Page404.jsx";
+import {Layout, Conference, Page404, ConferenceDetail} from "./components/index.js";
 
 const router = createBrowserRouter([
     {
