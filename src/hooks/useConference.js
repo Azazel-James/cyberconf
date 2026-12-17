@@ -6,7 +6,7 @@ export function useConference(id) {
     const [conference, setConference] = useState(null);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
-    const navigate = useNavigate();
+    const navigate = useNavigate(); //used to navigate the user to a new page without interacting
 
     useEffect(() => {
         const controller = new AbortController();
